@@ -108,7 +108,7 @@ curl --location --no-progress-meter \
   chmod 755 $install_dir/butane
 
 # Install rosa CLI
-github_download_latest_asset openshift/rosa "rosa_Linux_x86_64.tar.gz" | \
+github_download_latest_asset openshift/rosa "rosa-linux.tar.gz" | \
   tar xvfz - --directory $install_dir rosa
 
 # Install ocm CLI
@@ -138,7 +138,7 @@ curl --location --no-progress-meter \
 
 # Install OpenShift Local (formerly known as CodeReady Containers)
 curl --location --no-progress-meter \
-  https://developers.redhat.com/content-gateway/rest/mirror/pub/openshift-v4/clients/crc/latest/crc-linux-amd64.tar.xz | \
+  https://mirror.openshift.com/pub/cgw/crc/latest/crc-linux-amd64.tar.xz | \
   tar xvfJ - --directory $install_dir --strip-components=1 --no-anchored --wildcards crc
 
 # Install cosign
